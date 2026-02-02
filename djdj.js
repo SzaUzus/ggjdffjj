@@ -1,3 +1,6 @@
+// Hide the default cursor
+document.body.style.cursor = 'none';
+
 // Select the cursor element and the audio element
 const cursor = document.createElement('div');
 cursor.id = 'customCursor';
@@ -17,7 +20,7 @@ Object.assign(cursor.style, {
   left: '0px',
   fontSize: '32px',
   pointerEvents: 'none',
-  zIndex: 9999,
+  zIndex: 999999,
   userSelect: 'none',
   transformOrigin: 'center',
   animation: 'rainbowFlash 4s linear infinite, spin 2s linear infinite',
